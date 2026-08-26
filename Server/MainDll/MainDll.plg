@@ -1,0 +1,62 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: MainDll - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\Users\ADMINI~1\AppData\Local\Temp\RSP7772.tmp" with contents
+[
+/nologo /MT /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /D "_USRDLL" /D "MAINDLL_EXPORTS" /Fp"Release/MainDll.pch" /Yu"stdafx.h" /Fo"Release/" /Fd"Release/" /FD /c 
+"F:\老狼远程协助软件编写教程\二、加入Socket数据传输的内核\3.2\MainDll\MainDll.cpp"
+"F:\老狼远程协助软件编写教程\二、加入Socket数据传输的内核\3.2\MainDll\ClientSocket.cpp"
+"F:\老狼远程协助软件编写教程\二、加入Socket数据传输的内核\3.2\MainDll\common\Buffer.cpp"
+"F:\老狼远程协助软件编写教程\二、加入Socket数据传输的内核\3.2\MainDll\common\until.cpp"
+]
+Creating command line "cl.exe @C:\Users\ADMINI~1\AppData\Local\Temp\RSP7772.tmp" 
+Creating temporary file "C:\Users\ADMINI~1\AppData\Local\Temp\RSP7773.tmp" with contents
+[
+/nologo /MT /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /D "_USRDLL" /D "MAINDLL_EXPORTS" /Fp"Release/MainDll.pch" /Yc"stdafx.h" /Fo"Release/" /Fd"Release/" /FD /c 
+"F:\老狼远程协助软件编写教程\二、加入Socket数据传输的内核\3.2\MainDll\StdAfx.cpp"
+]
+Creating command line "cl.exe @C:\Users\ADMINI~1\AppData\Local\Temp\RSP7773.tmp" 
+Creating temporary file "C:\Users\ADMINI~1\AppData\Local\Temp\RSP7774.tmp" with contents
+[
+kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib  ..\common\zlib\zlib.lib  Wininet.lib /nologo /dll /incremental:no /pdb:"Release/MainDll.pdb" /machine:I386 /out:"Release/MainDll.dll" /implib:"Release/MainDll.lib" 
+".\Release\StdAfx.obj"
+".\Release\MainDll.obj"
+".\Release\ClientSocket.obj"
+".\Release\Buffer.obj"
+".\Release\until.obj"
+]
+Creating command line "link.exe @C:\Users\ADMINI~1\AppData\Local\Temp\RSP7774.tmp"
+<h3>Output Window</h3>
+Compiling...
+StdAfx.cpp
+Compiling...
+MainDll.cpp
+ClientSocket.cpp
+F:\老狼远程协助软件编写教程\二、加入Socket数据传输的内核\3.2\MainDll\ClientSocket.cpp(322) : warning C4018: '>=' : signed/unsigned mismatch
+F:\老狼远程协助软件编写教程\二、加入Socket数据传输的内核\3.2\MainDll\ClientSocket.cpp(401) : warning C4244: 'initializing' : conversion from 'double' to 'unsigned long', possible loss of data
+F:\老狼远程协助软件编写教程\二、加入Socket数据传输的内核\3.2\MainDll\ClientSocket.cpp(455) : warning C4018: '>=' : signed/unsigned mismatch
+F:\老狼远程协助软件编写教程\二、加入Socket数据传输的内核\3.2\MainDll\ClientSocket.cpp(483) : warning C4018: '==' : signed/unsigned mismatch
+Buffer.cpp
+until.cpp
+F:\老狼远程协助软件编写教程\二、加入Socket数据传输的内核\3.2\MainDll\common\until.cpp(210) : warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+F:\老狼远程协助软件编写教程\二、加入Socket数据传输的内核\3.2\MainDll\common\until.cpp(340) : warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+Generating Code...
+Linking...
+LINK : warning LNK4089: all references to "ADVAPI32.dll" discarded by /OPT:REF
+LINK : warning LNK4089: all references to "USER32.dll" discarded by /OPT:REF
+LINK : warning LNK4089: all references to "WININET.dll" discarded by /OPT:REF
+LINK : warning LNK4089: all references to "WS2_32.dll" discarded by /OPT:REF
+LINK : warning LNK4089: all references to "WTSAPI32.dll" discarded by /OPT:REF
+
+
+
+<h3>Results</h3>
+MainDll.dll - 0 error(s), 11 warning(s)
+</pre>
+</body>
+</html>

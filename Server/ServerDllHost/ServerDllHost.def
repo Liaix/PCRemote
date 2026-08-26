@@ -1,0 +1,5 @@
+LIBRARY "PCRemoteServer"
+EXPORTS
+    PCRemoteServer_Start=_PCRemoteServer_Start@0
+    PCRemoteServer_Stop=_PCRemoteServer_Stop@4
+    PCRemoteServer_IsRunning=_PCRemoteServer_IsRunning@0

@@ -1,0 +1,205 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{641F8522-12DA-44AC-9964-D919F10A1224}</ProjectGuid>
+    <RootNamespace>PCRemote</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(ProjectDir)..\Debug\</OutDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(ProjectDir)..\Release\</OutDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)include;$(ProjectDir)..\balloonui-main\balloonui-main\balloonui;$(ProjectDir)..\balloonui-main\balloonui-main\wtl9.0;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <DisableSpecificWarnings>4302;4838;4828;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(ProjectDir)lib;$(ProjectDir)..\balloonui-main\balloonui-main\Bin\Debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>balloonui.lib;gdiplus.lib;winmm.lib;comctl32.lib;ws2_32.lib;iphlpapi.lib;pdh.lib;$(ProjectDir)..\common\zlib\zlib.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <IgnoreSpecificDefaultLibraries>LIBCMT;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)include;$(ProjectDir)..\balloonui-main\balloonui-main\balloonui;$(ProjectDir)..\balloonui-main\balloonui-main\wtl9.0;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <DisableSpecificWarnings>4302;4838;4828;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
+      <AdditionalLibraryDirectories>$(ProjectDir)lib;$(ProjectDir)..\balloonui-main\balloonui-main\Bin\Release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>balloonui.lib;gdiplus.lib;winmm.lib;comctl32.lib;ws2_32.lib;iphlpapi.lib;pdh.lib;$(ProjectDir)..\common\zlib\zlib.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <IgnoreSpecificDefaultLibraries>LIBCMT;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <None Include="ReadMe.txt" />
+    <None Include="res\PCRemote.ico" />
+    <None Include="res\PCRemote.rc2" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="PCRemote.h" />
+    <ClInclude Include="BalloonToolbar.h" />
+    <ClInclude Include="DownloadManager.h" />
+    <ClInclude Include="DownloadManagerDlg.h" />
+    <ClInclude Include="RemoteSystemInfoDlg.h" />
+    <ClInclude Include="RemoteKeyboardLogDlg.h" />
+    <ClInclude Include="include\Buffer.h" />
+    <ClInclude Include="include\CpuUsage.h" />
+    <ClInclude Include="include\HPSocketServer.h" />
+    <ClInclude Include="include\IniSettings.h" />
+    <ClInclude Include="PCRemoteDlg.h" />
+    <ClInclude Include="RemoteDesktopDlg.h" />
+    <ClInclude Include="RemoteAudioDlg.h" />
+    <ClInclude Include="RemoteFileDlg.h" />
+    <ClInclude Include="RemoteTerminalDlg.h" />
+    <ClInclude Include="RemoteProcessDlg.h" />
+    <ClInclude Include="RemoteRegistryDlg.h" />
+    <ClInclude Include="RemoteServiceDlg.h" />
+    <ClInclude Include="RemoteWindowDlg.h" />
+    <ClInclude Include="RemoteVideoDlg.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="SettingsDlg.h" />
+    <ClInclude Include="ServerBuilderDlg.h" />
+    <ClInclude Include="targetver.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="PCRemote.cpp" />
+    <ClCompile Include="BalloonToolbar.cpp" />
+    <ClCompile Include="DownloadManager.cpp" />
+    <ClCompile Include="DownloadManagerDlg.cpp" />
+    <ClCompile Include="RemoteSystemInfoDlg.cpp" />
+    <ClCompile Include="RemoteKeyboardLogDlg.cpp" />
+    <ClCompile Include="include\Buffer.cpp" />
+    <ClCompile Include="include\CpuUsage.cpp" />
+    <ClCompile Include="include\HPSocketServer.cpp" />
+    <ClCompile Include="include\IniSettings.cpp" />
+    <ClCompile Include="PCRemoteDlg.cpp" />
+    <ClCompile Include="RemoteDesktopDlg.cpp" />
+    <ClCompile Include="RemoteAudioDlg.cpp" />
+    <ClCompile Include="RemoteFileDlg.cpp" />
+    <ClCompile Include="RemoteTerminalDlg.cpp" />
+    <ClCompile Include="RemoteProcessDlg.cpp" />
+    <ClCompile Include="RemoteRegistryDlg.cpp" />
+    <ClCompile Include="RemoteServiceDlg.cpp" />
+    <ClCompile Include="RemoteWindowDlg.cpp" />
+    <ClCompile Include="RemoteVideoDlg.cpp" />
+    <ClCompile Include="SettingsDlg.cpp" />
+    <ClCompile Include="ServerBuilderDlg.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="PCRemote.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\balloonui-main\balloonui-main\balloonui\balloonui.vcxproj">
+      <Project>{D4F8A1B7-2C95-4A36-B0E8-5F7A9C3D1E04}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\Server\Loder\Loder.vcxproj">
+      <Project>{F7F62BC1-72DB-4B1B-8A2D-9D13CFA47B44}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\Server\MainDllHost\MainDllHost.vcxproj">
+      <Project>{B30D53C4-201D-4860-93FA-73C87FA0396B}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+    <ProjectReference Include="..\Server\ServerDllHost\ServerDllHost.vcxproj">
+      <Project>{6D408621-4B33-48A2-9049-2A174D583A45}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemGroup>
+  <Target Name="RemoveLegacyRuntimeSidecars" AfterTargets="Build">
+    <Delete Files="$(OutDir)HPSocket_U.dll;$(OutDir)HPSocket_UD.dll;$(OutDir)balloonui.dll" />
+  </Target>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="PCRemote.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

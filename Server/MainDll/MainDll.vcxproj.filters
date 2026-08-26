@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{D6EB71A1-C55E-4BA7-A27B-C3761EF824D0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{E9519122-3ECA-4D9C-953F-857D8D1B36C5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="DynamicAPI.cpp"><Filter>源文件</Filter></ClCompile>
+    <ClCompile Include="MainDll.cpp"><Filter>源文件</Filter></ClCompile>
+    <ClCompile Include="TransportClient.cpp"><Filter>源文件</Filter></ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="DynamicAPI.h"><Filter>头文件</Filter></ClInclude>
+    <ClInclude Include="include\MainDllApi.h"><Filter>头文件</Filter></ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="MainDll.def" />
+  </ItemGroup>
+</Project>

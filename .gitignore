@@ -1,0 +1,50 @@
+# Visual Studio workspace/cache
+.vs/
+**/.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.ipch
+*.pch
+*.aps
+*.ncb
+
+# C/C++ build products
+Debug/
+Release/
+x64/
+Win32/
+**/Debug/
+**/Release/
+**/x64/
+**/Win32/
+**/obj/
+**/ipch/
+*.pdb
+*.ilk
+*.idb
+*.iobj
+*.ipdb
+*.tlog
+*.lastbuildstate
+*.log
+
+# Runtime/generated data
+GeneratedServer/
+Captures/
+Recordings/
+*.dmp
+*.tmp
+*.temp
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.bak
+*.orig
+

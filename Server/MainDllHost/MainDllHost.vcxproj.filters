@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{84F27521-CE42-4C55-9E86-D0012E8E9C19}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\MainDll\common\DesktopOperations.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\MainDll\common\FileOperations.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\MainDll\common\ProcessOperations.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\MainDll\common\RegistryOperations.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\MainDll\common\ServiceOperations.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\MainDll\common\WindowOperations.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\MainDll\common\AudioOperations.cpp" />
+    <ClCompile Include="..\MainDll\common\VideoOperations.cpp" />
+    <ClCompile Include="..\MainDll\common\KeyboardAudit.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\MainDll\common\DesktopOperations.h" />
+    <ClInclude Include="..\MainDll\common\FileOperations.h" />
+    <ClInclude Include="..\MainDll\common\ProcessOperations.h" />
+    <ClInclude Include="..\MainDll\common\RegistryOperations.h" />
+    <ClInclude Include="..\MainDll\common\ServiceOperations.h" />
+    <ClInclude Include="..\MainDll\common\WindowOperations.h" />
+    <ClInclude Include="..\MainDll\common\AudioOperations.h" />
+    <ClInclude Include="..\MainDll\common\VideoOperations.h" />
+    <ClInclude Include="..\MainDll\common\KeyboardAudit.h" />
+  </ItemGroup>
+</Project>

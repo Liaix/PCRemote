@@ -1,0 +1,10 @@
+LIBRARY "MainDll"
+
+EXPORTS
+    MainDll_Create=_MainDll_Create@8
+    MainDll_Destroy=_MainDll_Destroy@4
+    MainDll_Connect=_MainDll_Connect@12
+    MainDll_Disconnect=_MainDll_Disconnect@4
+    MainDll_Send=_MainDll_Send@12
+    MainDll_IsConnected=_MainDll_IsConnected@4
+    MainDll_GetLastErrorText=_MainDll_GetLastErrorText@12

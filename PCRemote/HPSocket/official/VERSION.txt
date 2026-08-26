@@ -1,0 +1,7 @@
+HP-Socket source: https://gitee.com/ldcsaa/HP-Socket
+Branch: master
+Commit: 8250811aa70fb9e9bb43279c40ff6b872909e90b
+Toolset: Visual Studio 2022 (v143), Win32, Unicode
+
+HPSocket_v143_UD.lib imports HPSocket_UD.dll (Debug).
+HPSocket_v143_U.lib imports HPSocket_U.dll (Release).
